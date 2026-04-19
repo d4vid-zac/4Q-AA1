@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+</head>
+<body>
+    <link rel="stylesheet" href="signup.css">
+</body>
+</html>
+
+<!--
+Purpose: Validates user information through a sign up form
+Author: David Paul P. Zacal
+Date: 04/19/26
+-->
+
+<h2>Signup Form</h2>
+
+<form onsubmit="return validateForm()">
+
+<h3>Welcome!</h3>
+
+First Name:
+<input type="text" id="firstname" onblur="validateForm()">
+<span id="firstnameem"></span><br><br>
+
+Last Name:
+<input type="text" id="lastname">
+<span id="lastnameem"></span><br><br>
+
+Birthdate:
+<input type="date" id="birthdate">
+<span id="birthdateem"></span><br><br>
+
+Sex:<br>
+<input type="radio" name="sex" value="male"> Male<br>
+<input type="radio" name="sex" value="female"> Female
+<span id="sexem"></span><br><br>
+
+Email:
+<input type="email" id="email">
+<span id="emailem"></span><br><br>
+
+Username:
+<input type="text" id="username">
+<span id="usernameem"></span><br><br>
+
+Password:
+<input type="password" id="password">
+<span id="passwordem"></span><br><br>
+
+Confirm Password:
+<input type="password" id="confirmpassword">
+<span id="confirmpasswordem"></span><br><br>
+
+Do you use AI in education?
+<select id="AIuse">
+<option value="">Required</option>
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+<span id="AIuseem"></span><br><br>
+
+Is AI helpful in education?<br>
+<input type="checkbox" name="help" value="yes"> Yes<br>
+<input type="checkbox" name="help" value="no"> No
+<span id="helpem"></span><br><br>
+
+How do you use AI in education?<br>
+<input type="radio" name="EDuse" value="research"> Research<br>
+<input type="radio" name="EDuse" value="homework"> Homework<br>
+<input type="radio" name="EDuse" value="learning"> Learning
+<span id="EDuseem"></span><br><br>
+
+<input type="submit" value="Submit">
+
+<p id="msg"></p>
+
+</form>
+
+<br>
+<a href="index.html">Home</a>
+
+<script src="script.js"></script>
+</body>
+</html>

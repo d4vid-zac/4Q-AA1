@@ -1,0 +1,92 @@
+/*
+Purpose: Validates user information through a sign up form
+Author: David Paul P. Zacal
+Date: 04/19/26
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    background: linear-gradient(to bottom right, darkblue, orange);
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    color: black;
+    background: none;
+    margin: 20px 0;
+    padding: 0;
+}
+
+h3 {
+    text-align: center;
+    color: black;
+}
+
+form {
+    background-color: white;
+    width: 300px;
+    margin: 50px auto;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: left;
+}
+
+input {
+    width: 100%;
+    padding: 5px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+select {
+    width: 100%;
+    padding: 5px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+span {
+    color: red;
+    font-size: 12px;
+}
+
+input[type=radio] {
+    width: auto;
+}
+
+input[type=checkbox] {
+    width: auto;
+}
+
+input[type="submit"] {
+    color: white;
+    background-color: darkblue;
+    width: 100%;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: purple;
+}
+
+a {
+    color: white;
+    background-color: darkblue;
+    display: block;
+    width: 120px;
+    margin: 20px auto;
+    padding: 8px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: orange;
+}
